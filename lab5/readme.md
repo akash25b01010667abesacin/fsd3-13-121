@@ -22,3 +22,10 @@
   2. it must return html 
   3. must be closed at the calling time
   4. it can be use anytime anywhere
+
+  REACT COMPONENT
+
+any app is build by different comment
+is type of function js
+it 
+
