@@ -1,25 +1,26 @@
 function Book(props) {
   return (
-    <div className="max-w-xs rounded-xl overflow-hidden shadow-md bg-white border border-gray-200 hover:shadow-lg transition-shadow duration-300 flex flex-col">
+    <article className="flex w-full flex-col overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
       <img
         src={props.image}
         alt={props.name}
-        className="w-full h-56 object-cover"
+        className="h-56 w-full object-cover"
+        loading="lazy"
       />
-      <div className="p-4 flex flex-col justify-between flex-grow">
-        <h1 className="text-lg font-bold text-gray-900 line-clamp-2 mb-2">
+      <div className="flex flex-1 flex-col p-4">
+        <h2 className="mb-3 line-clamp-2 text-base font-bold text-slate-900">
           {props.name}
-        </h1>
-        <div className="flex items-center justify-between mt-auto pt-2 border-t border-gray-100">
-          <h2 className="text-xl font-semibold text-indigo-600">
-            {props.price}
-          </h2>
-          <h2 className="text-sm font-medium text-amber-600 bg-amber-50 px-2.5 py-0.5 rounded-full">
+        </h2>
+        <div className="mt-auto flex items-center justify-between border-t border-slate-100 pt-3">
+          <span className="text-lg font-semibold text-indigo-600">
+            ${Number(props.price).toFixed(2)}
+          </span>
+          <span className="rounded-full bg-amber-50 px-2.5 py-1 text-sm font-semibold text-amber-700">
             ★ {props.rating}
-          </h2>
+          </span>
         </div>
       </div>
-    </div>
+    </article>
   );
 }
 
